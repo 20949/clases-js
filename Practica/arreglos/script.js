@@ -74,6 +74,7 @@ console.log(listadoProductos)
     Solicitar al usuario que ingrese nombres de productos hasta que ingrese la frase salir. dichos nombres guardarlos en un arreglo, y luego recorrer el arreglo mostrando todos sus datos/elementos.
 
 */
+
 /*
 let nombresProductos = [];
 let productoIngresado = prompt('Ingrese el título del producto');
@@ -85,7 +86,8 @@ while (productoIngresado != "salir") {
     productoIngresado = prompt("Ingrese el título del nuevo producto")
     nombresProductos.push(productoIngresado)
 }
-    */
+    
+*/
 
 /* 
     FORMAS DE RECORRER UN ARREGLO.
@@ -102,18 +104,73 @@ for (let i = 0; i <= listadoProductos.length - 1; i++) {
 
 
 /* EJEMPLO 2: Solicitar los precios de 5 productos, guardar cada precio en un listado propio. Luego recorrer el arreglo y mostrar el consola el total de precios. */
+
+
 let listadoPrecios = [];
 for (let i = 1; i <= 5; i++) {
     let precio = Number(prompt("Ingrese el precio del producto"))
     listadoPrecios.push(precio)
 }
 
+// listadoPrecios = [1000,2300,5000,1000,1500];
+
 // RECORRER EL ARREGLO PARA ACCEDER A CADA VALOR Y ACUMULARLO EN UNA VARIABLE PARA SABER EL TOTAL.
 let total = 0;
 for (let i = 0; i <= listadoPrecios.length - 1; i++) {
     total = total + listadoPrecios[i]
 }
+    
+// Ejemplo del for.
+/* 
+1º vuelta: 
+    - i = 0. 
+    - total = 0 + 1000
+    - total = 1000;
+2º vuelta:
+    - i = 1
+    - total = 1000 + 2300.
+    - total = 3300;
 
+    */
+    
 // Cuando termina el for, se recorrio todos los elementos del arreglo. Entonces, ya tengo acumulado todos los valores en la variable total.
 
 console.log(`El total de precios es de: ${total}`)
+
+
+
+
+
+/* 
+
+Modificar elementos de un arreglo.
+
+    - A partir del siguiente arreglo, modificar todos aquellos valores que sean iguales a "Mouse Gamer". Reemplazar el valor por 'Mouse para juegos'.
+
+    listadoProductos = ["Pc de oficina", "Teclado Sony", "Mouse Gamer", "Pendrive 100gb", "Mouse Gamer", "Router TP-Link"]
+*/
+
+let listadoProd = ["Pc de oficina", "Teclado Sony", "Mouse Gamer", "Pendrive 100gb", "Mouse Gamer", "Router TP-Link"]
+
+/* 
+    El forof nos permite recorrer cada elemento de un listado, el bloque de código se ejecuta una vez por cada elemento.
+
+    ** Al usar un forof unicamente tengo el dato, pero no la posición del elemento.
+    for (const producto of listadoProd) {
+        if(producto === "Mouse Gamer") {
+            listadoProd[]
+        }
+    }
+*/
+console.log(listadoProd)
+
+for (let i = 0; i < listadoProd.length; i++) {
+    if (listadoProd[i] === "Mouse Gamer") {
+        listadoProd[i] = "Mouse para juegos"
+    }
+}
+
+console.log(listadoProd)
+
+
+

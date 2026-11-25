@@ -40,7 +40,6 @@ let contadorIntentos = 1;
 let success = false;
 
 while (success === false && contadorIntentos < 4) {
-
     console.log('Credenciales incorrectas, vuelva a intentarlo.')
     emailIngresado = prompt('Ingrese nuevamente su email')
     passwordIngresada = prompt('Ingrese nuevamente su password')
