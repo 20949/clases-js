@@ -23,6 +23,7 @@
     Para hacer dinámica una función, debemos especificar parámetros de entrada.
     Estos parámetros podemos verlos como variables que podemos utilizar dentro de la función, pero que su valor vienen establecidos desde fuera, desde la invocación de esa función.
 */
+/*
 function realizarSuma(valorUno, valorDos) {
     // el bloque de código a ejecutar.
     const resultado = valorUno + valorDos;
@@ -46,14 +47,14 @@ function realizarDivision(valorUno, valorDos) {
 
 realizarDivision(10, 2);
 realizarDivision(10, 0);
-
+*/
 
 /*
     return: Esta palabra clave dentro de las funciones es fundamental en aquellos casos donde necesitamos que el resultado obtenido dentro del proceso de la función, sea devuelto al programa principal.
     Por ejemplo: crear una función, que calcule el total obtenido de un listado de precios. Luego obtener ese resultado, y calcular el promedio.
 */
 
-
+/*
 const listadoPrecio = [1000, 5000, 3000];
 
 function calcularTotal() {
@@ -69,7 +70,7 @@ const total = calcularTotal();
 console.log(total);
 const promedio = total / listadoPrecio.length;
 console.log(`El promedio es de: ${promedio}`)
-
+*/
 
 /*
     Crear funciones para: (recordar retornar los valores calculado al programa principal)
@@ -79,4 +80,38 @@ console.log(`El promedio es de: ${promedio}`)
 
 */
 
+const listadoPrecio = [1000, 5000, 3000];
+const listadoPrecio2 = [3500, 2200,1200];
 
+function calcularMaximo(listado) {
+
+    
+
+        let maximo = listado[0];
+
+        for(const precio of listado ) {
+            if(precio > maximo) {
+                maximo = precio;
+            }
+    }
+    return maximo ;
+ }
+
+ function calcularMinimo(listado) {
+    
+
+    let minimo = listado[0];
+
+    for(const precio of listado) {
+        if(precio < minimo) {
+            minimo = precio;
+        }
+    }
+    return minimo;
+ }
+
+ const maximoPrecio = calcularMaximo(listadoPrecio);
+ const minimoPrecio = calcularMinimo(listadoPrecio);
+
+ console.log(`Valor Maxim0 Encontrado:${maximoPrecio}`);
+ console.log(`Valor Minimo Encontrado:${minimoPrecio}`);
