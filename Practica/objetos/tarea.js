@@ -11,3 +11,47 @@
     - Opcional: Se puede ser solo con dos objetos, sin necesidad de usar un array. En caso de querer usar un array se puede, y se debe recorrer dicho array con un iterador (forof, o for.)
 
 */
+
+const persona1 ={
+
+    nombre:'Roberto',
+    edad: 30,
+    direccion: 'Los Cardos 298',
+    email: 'Roberto@gmail.com',
+    profecion:'Programador'
+};
+
+const persona2 ={
+
+    nombre: 'Rocio',
+    edad: 40,
+    direccion: 'Los Zorzalez 982',
+    mail: 'Rocio@gmail.com',
+    profecion: 'administrativa',
+} 
+
+
+function categoriaVerificar (edad) {
+    if (edad >= 0 && edad <=18){
+       return 'Juvenil';
+    }
+        else if(edad >=19 && edad <=60){
+            return 'Adulto';
+    }
+        else if(edad > 60) {
+            return'Veterano';
+        } else {
+            return 'Edad no valida';
+        }
+    }
+
+function mostrarDescripcion(persona) {
+   const categoria = categoriaVerificar (persona.edad);
+
+
+    console.log(`Hola mi Nombre es=${persona.nombre},Te cuento mi Edad${persona.edad}Mi Profecion es=${persona.profecion} y soy de categoria${categoria}`);
+}
+
+mostrarDescripcion(persona1);
+mostrarDescripcion(persona2);
+
