@@ -4,6 +4,8 @@
 
     2. Dar la posibilidad al usuario que pueda seleccionar un producto (en base a su ID) para comprar, una vez seleccionado solicitar la cantidad de producto a comprar. Verificar que haya unidades disponbiles, e informar si se puede realizar la compra o no. 
     
+    3. Agregar la posibilidad de filtrar productos por categoria, permitir al usuario que ingrese una categoria, y en base a esa filtrar los productos, sino existe ningún producto con esa categoria no permiter seleccionar uno para su compra. 
+    * Intentar usar un find en reemplazo del forof que usamos para buscar el producto en base al ID seleccionado.
 
 */
 
@@ -74,6 +76,8 @@ for (const producto of listadoProductos) {
 
 /* 2.A Solicitar al usuario un ID a comprar */
 const idSeleccionado = prompt("Por favor ingrese el ID del producto a comprar")
+
+// ************* FIND.
 
 /* A partir del ID seleccionado, vamos a buscar cuales de los objetos tiene ese mismo ID.*/
 let prodSeleciconado = null;
