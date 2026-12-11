@@ -68,11 +68,25 @@ const productoSeis = {
 
 const listadoProductos = [productoUno, productoDos, productoTres, productoCuatro, productoCinco, productoSeis]
 
+const listadoFiltrado =[]
+
+const categoriaIngresada =prompt(`Ingrese la categoria deseada`)
+
+for(const producto of listadoProductos){
+    if(producto.categoria===categoriaIngresada){
+        listadoFiltrado.push(producto)
+    }
+}
+if(listadoFiltrado.length===0){
+    console.log(`No pertenece a ningun producto`)
+}else{
 
 /* 1. Mostrar listado de productos */
-for (const producto of listadoProductos) {
+for (const producto of listadoFiltrado) {
     console.log(`ID: ${producto.id} - Título: ${producto.titulo} - Precio: ${producto.precio} - U. Disponibles: ${producto.stock} - Categoría: ${producto.categoria}`)
 }
+
+
 
 /* 2.A Solicitar al usuario un ID a comprar */
 const idSeleccionado = prompt("Por favor ingrese el ID del producto a comprar")
@@ -81,7 +95,7 @@ const idSeleccionado = prompt("Por favor ingrese el ID del producto a comprar")
 
 /* A partir del ID seleccionado, vamos a buscar cuales de los objetos tiene ese mismo ID.*/
 let prodSeleciconado = null;
-for (const producto of listadoProductos) {
+for (const producto of listadoFiltrado) {
     if (producto.id === idSeleccionado) {
         prodSeleciconado = producto
     }
@@ -98,7 +112,7 @@ if (prodSeleciconado === null) {
         console.log(`La cantidad solicitada supera al stock disponible, unidades disponibles: ${prodSeleciconado.stock}`)
     }
 }
-
+}
 
 
 

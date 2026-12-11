@@ -91,7 +91,7 @@ if (listadoFiltrado.length === 0) {
 
     const idIngresado = prompt('ingrese numero de id');
     // buscar en el listado aquel  elemento que tenga ese ID.
-    // find recorre el arreglo buscando en base al resultado de la comparación del return, y devuelve el objeto encontrado, o si no lo encuentra devuelve undefined.
+    // find recorre el arreglo buscando en base al resultado de la comparación del return, y devuelve   el objeto encontrado, o si no lo encuentra devuelve undefined.
     const elementoEncontrado = listadoFiltrado.find((elemento) => {
         return elemento.id === idIngresado;
     })

@@ -25,7 +25,7 @@
 */
 
 
-let listadoProductos = ["Termo Stanley", "Bombia Acero Inoxidable"]
+let listadoProductos = ["Termo Stanley", "Bombilla Acero Inoxidable"]
 
 console.log(listadoProductos[0])
 console.log(listadoProductos[1])

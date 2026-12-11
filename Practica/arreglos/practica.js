@@ -14,6 +14,7 @@ let listadoPrecios = [1000, 2300, 5000, 1000, 1500, 700];
 let valorMaximo = listadoPrecios[0]; // referencia inicial para poder comparar.
 let valorMinimo = listadoPrecios[0];
 let contador = 0;
+
 for (const precio of listadoPrecios) {
 
     if (precio > valorMaximo) {
