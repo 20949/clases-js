@@ -28,3 +28,27 @@ while (idSeleccionado != "salir") {
 
     // Realizar el mismo proceso que ya hemos hecho: buscar el producto, verificar que exista, solicitar cantidad, verifica stock. pero en este caso lo vamos a hacer con las funciones de orden superior.
 }
+
+const productosDisponibles = listadoProductos.filter((producto) => producto.stock > 0);
+
+const listadoAMostrar = productosDisponibles
+    .map((producto) => `id: ${producto.id} - ${producto.titulo} ($${producto.precio})  | stock: ${producto.stock}`)
+
+    while (opcion !='salir') {
+        opcion = prompt (
+            `ingrese el id del producto que desea comprar (o escriba 'salir' para finalizar )`)
+            if(opcion ===null || opcion.toLowerCase()=== 'salir') {
+                breck;
+            }
+
+            const indiceProducto =listadoProductos.findIndex((prod) => prod.id === idIngresado);
+
+                if(indiceProducto === -1) {
+                    console.log(`El id ingresado no corresponde a ningun producto`);
+
+                }
+
+                const productoEncontrado = listadoProductos[indiceProducto];
+                const cantidad =Number(prompt(`ingrese la cantidad de ${productoEncontrado.titulo}(stock disponible:${productoEncontrado.stock})`))
+        )
+    }

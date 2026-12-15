@@ -83,6 +83,7 @@ const listadoProductos = [productoUno, productoDos, productoTres, productoCuatro
 
 /* EJEMPLO de .find() 
 Buscamos un elemento por su categoria.
+
 * En el caso de querer buscar por categoría no nos sirve porque solo devuelve un unico ELEMENTO. Para ello se usa la función filter().
 
 */
